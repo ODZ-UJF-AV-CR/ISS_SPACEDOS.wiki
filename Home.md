@@ -1,5 +1,5 @@
 # SPACEDOS data format
-## This description of data format is for format version **S01**.
+## Format version S01.
 
 Example of output:
 ```
@@ -42,9 +42,8 @@ filter suppressions | 0..65535 | Dec | Number of ussage of digital filter for do
 256-th ch. | 0..65535 |  Dec |Number of events in 256-th ch.
 flux | 0..65535 | Dec | Flux calculated for channels above noise
 
-#
 
-## This description of data format is for format version **S04**.
+## Format version S04.
 
 Example of output:
 ```
